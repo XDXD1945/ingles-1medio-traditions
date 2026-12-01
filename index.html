@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Traditions and festivities · Estudio 1° medio</title>
+<style>
+:root{--bg:#f6efe0;--card:#fffaf0;--tx:#2e2418;--mu:#6b5b48;--ac:#a8452a;--ac2:#d9a21b;--ol:#5f6b2e;--ok:#2f7d3a;--ko:#b3261e;--ln:#e3d6bb;color-scheme:light}
+[data-theme=dark]{--bg:#1d1812;--card:#2a231a;--tx:#f3e9d6;--mu:#b9a98f;--ac:#e0825f;--ac2:#e5b73e;--ol:#a3b25a;--ok:#6fcf7a;--ko:#ff8b82;--ln:#43392a;color-scheme:dark}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--tx);font:clamp(16px,1.2vw+12px,18px)/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding-bottom:env(safe-area-inset-bottom)}
+header{position:sticky;top:0;z-index:10;background:var(--card);border-bottom:4px solid var(--ac);padding:env(safe-area-inset-top) max(12px,env(safe-area-inset-left)) 0 max(12px,env(safe-area-inset-right));box-shadow:0 2px 10px #0002}
+/* Franja de textil: elemento visual distintivo */
+.band{height:10px;background:repeating-linear-gradient(90deg,var(--ac) 0 18px,var(--ac2) 18px 30px,var(--ol) 30px 48px,var(--bg) 48px 54px)}
+.bar{display:flex;align-items:center;gap:8px;min-height:52px}
+.bar h1{font-size:clamp(1rem,3.5vw,1.25rem);margin:0;flex:1;font-family:Georgia,"Times New Roman",serif}
+button,select,input,textarea{font:inherit;color:inherit}
+button{min-height:44px;min-width:44px;border:2px solid var(--ln);background:var(--card);border-radius:12px;padding:6px 14px;cursor:pointer}
+button:hover{border-color:var(--ac)}
+:focus-visible{outline:3px solid var(--ac2);outline-offset:2px}
+nav{display:none;flex-wrap:wrap;gap:6px;padding:6px 0 10px}
+nav.open{display:flex}
+nav button{flex:1 1 40%}
+nav button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+@media(min-width:860px){nav{display:flex}nav button{flex:0 0 auto}#ham{display:none}}
+#pg{height:6px;background:var(--ln)}#pg i{display:block;height:100%;width:0;background:var(--ol);transition:width .4s}
+main{max-width:860px;margin:0 auto;padding:16px max(14px,env(safe-area-inset-left)) 40px max(14px,env(safe-area-inset-right))}
+section{display:none}section.on{display:block}
+h2{font-family:Georgia,serif;font-size:clamp(1.5rem,5vw,2.1rem);margin:.3em 0;color:var(--ac)}
+h3{margin:.2em 0 .4em;color:var(--ol)}
+.c{background:var(--card);border:1px solid var(--ln);border-radius:16px;padding:14px 16px;margin:12px 0;box-shadow:0 3px 10px #0001}
+.es{color:var(--mu);font-size:.92em}
+.g{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.hero{padding:22px 0 8px}.hero p{max-width:60ch}
+.q{background:var(--card);border:1px solid var(--ln);border-radius:14px;padding:12px;margin:10px 0}
+.opt{display:block;width:100%;text-align:left;margin:6px 0}
+.good{background:var(--ok)!important;color:#fff;border-color:var(--ok)!important}
+.bad{background:var(--ko)!important;color:#fff;border-color:var(--ko)!important}
+.ex{background:var(--bg);border-left:4px solid var(--ac2);padding:6px 10px;margin:6px 0;border-radius:6px}
+.sc{font-weight:700;color:var(--ac)}
+.pri{background:var(--ac);color:#fff;border-color:var(--ac)}
+.fc{perspective:900px;height:210px;max-width:420px;margin:12px auto;cursor:pointer}
+.fi{position:relative;width:100%;height:100%;transition:transform .6s;transform-style:preserve-3d}
+.fc.f .fi{transform:rotateY(180deg)}
+.fc div.s{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:14px;border:3px solid var(--ac);background:var(--card)}
+.fc .b{transform:rotateY(180deg);background:var(--ac2);color:#1d1812}
+.chip{display:inline-block;margin:3px;padding:8px 12px;border-radius:10px;border:2px solid var(--ac2);background:var(--card);cursor:pointer;min-height:44px}
+input[type=text],select,textarea{border:2px solid var(--ln);background:var(--bg);border-radius:10px;padding:8px;min-height:44px;max-width:100%}
+textarea{width:100%;min-height:140px}
+table{border-collapse:collapse;width:100%}td,th{border:1px solid var(--ln);padding:6px;text-align:left}
+.tw{overflow-x:auto}
+@media print{header,.np,nav{display:none}body{background:#fff;color:#000}section{display:none}section#tips{display:block}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<header><div class="band" aria-hidden="true"></div>
+<div class="bar"><button id="ham" aria-label="Abrir menú" aria-expanded="false">☰</button><h1>🎉 Traditions &amp; Festivities</h1><button id="th" aria-label="Cambiar modo claro/oscuro">🌓</button></div>
+<nav id="nav" aria-label="Secciones"></nav><div id="pg" role="progressbar" aria-label="Progreso general"><i></i></div></header>
+<main>
+<section id="inicio"><div class="hero"><h2>¡Prepara tu prueba de inglés!</h2>
+<p>Unidad <b>Traditions and festivities</b> (MINEDUC) / <b>Respecting traditions</b> (Teens in Motion 2). 1° medio, nivel A2-B1. Recorre las secciones en orden: <b>Vocabulario → Gramática → Fonética → Reading → Ejercicios → Simulacro</b>. Tu progreso se guarda en este dispositivo.</p>
+<p class="es">Consejo: estudia 20-30 minutos al día y haz el Simulacro al final.</p>
+<button class="pri" onclick="show('vocab')">Empezar ▶</button> <button onclick="resetAll()">Borrar mi progreso</button><p id="ps" class="sc"></p></div></section>
+
+<section id="vocab"><h2>Vocabulary</h2><p class="es">Pronunciación aproximada en español (las sílabas en MAYÚSCULA son las acentuadas).</p>
+<h3>Flashcards</h3><div id="fl"></div><h3>Lista completa</h3><div class="g" id="vl"></div></section>
+
+<section id="gram"><h2>Grammar</h2><div id="gr"></div></section>
+
+<section id="fon"><h2>Phonetics: -tion = /ʃən/</h2>
+<div class="c"><p>La terminación <b>-tion</b> suena <b>"shen"</b>, no "tion". El acento cae en la sílaba anterior: tra-<b>DI</b>-shen.</p>
+<p class="es">Error común: decir "tradi-<i>tion</i>" como en español. Ponle el sonido de "sh" (como en "shhh").</p><div id="ph"></div></div></section>
+
+<section id="read"><h2>Reading</h2><p class="es">Estrategia: lee las preguntas primero, luego busca (scanning) las respuestas.</p><div id="rd"></div></section>
+
+<section id="ej"><h2>Exercises</h2>
+<h3>Quiz (15 preguntas)</h3><div id="quiz"></div>
+<h3>Fill in the blanks</h3><div id="fill"></div>
+<h3>Order the words</h3><div id="ord"></div>
+<h3>Match: conectores</h3><div id="mat"></div>
+<h3>True or False</h3><div id="tf"></div>
+<h3>Writing</h3><div id="wr" class="c"></div></section>
+
+<section id="sim"><h2>Simulacro final</h2><p>20 preguntas mezcladas · 15 minutos.</p><button class="pri" id="sb">Comenzar simulacro</button> <b id="tm" class="sc"></b><div id="sq"></div><div id="sr"></div></section>
+
+<section id="tips"><h2>Tips para la prueba</h2>
+<div class="c"><h3>Reading</h3><ul><li><b>Skimming:</b> lee título y primera línea para la idea general.</li><li><b>Scanning:</b> busca fechas, nombres y números que pide la pregunta.</li><li><b>Cognados:</b> celebration, tradition, ceremony, legend se parecen al español. ¡Cuidado con falsos amigos!</li></ul></div>
+<div class="c"><h3>Errores comunes</h3><ul><li><i>costume</i> = disfraz (costumbre = <i>custom</i>).</li><li>I have <s>went</s> → I have <b>gone/been</b>. Con fecha exacta usa pasado simple.</li><li>I <s>use to</s> → I <b>used to</b> play.</li><li>more <s>crowded</s>... "more crowded than"; "the most colorful" (no "more most").</li><li>Pronunciar -tion como "tion".</li></ul></div>
+<div class="c"><h3>Cheat sheet</h3><div class="tw"><table><tr><th>Tema</th><th>Fórmula / ejemplo</th></tr>
+<tr><td>Present perfect</td><td>have/has + participio: I have seen fireworks.</td></tr>
+<tr><td>Used to</td><td>used to + verbo: I used to play with a spinning top.</td></tr>
+<tr><td>Conectores</td><td>although (aunque) · however (sin embargo) · in addition (además) · on the other hand (por otro lado) · first, then, next, finally</td></tr>
+<tr><td>Opinión</td><td>In my opinion… · I think… · From my point of view…</td></tr>
+<tr><td>Comparar</td><td>more crowded than · the most colorful</td></tr>
+<tr><td>Fonética</td><td>-tion = /ʃən/</td></tr></table></div>
+<button class="np" onclick="window.print()">🖨️ Imprimir cheat sheet</button></div></section>
+</main>
+<script>
+/* ===== CONTENIDO EDITABLE =====
+ Cada pregunta: [enunciado, [opciones], índice_correcta(0=primera), explicación]. Agrega más filas a cualquier arreglo. */
+
+// VOCABULARIO: "palabra|español|pronunciación|ejemplo"
+const VOC=`tradition|tradición|tra-DI-shen|Eating cake is a family tradition.
+festivity|festividad|fes-TI-vi-ti|The festivity lasts three days.
+carnival|carnaval|CAR-ni-val|The carnival is very colorful.
+crowded|lleno de gente|CRAU-did|The street is crowded today.
+colorful|colorido|CA-lor-ful|She wears a colorful dress.
+wonderful|maravilloso|UAN-der-ful|It is a wonderful celebration.
+celebration|celebración|se-le-BREI-shen|The celebration starts at noon.
+custom|costumbre|CAS-tem|It is a local custom.
+heritage|herencia, patrimonio|JE-ri-tich|We are proud of our heritage.
+ancestor|antepasado|AN-ses-ter|My ancestors lived here.
+ritual|ritual|RI-chu-al|The ritual is very old.
+parade|desfile|pa-REID|We watch the parade.
+costume|disfraz|COS-tium|He wears a costume.
+fireworks|fuegos artificiales|FAIR-uerks|We see fireworks at night.
+feast|banquete|FIST|The family has a big feast.
+folklore|folclor|FOUK-lor|Chilean folklore has many dances.
+belief|creencia|bi-LIF|It is a religious belief.
+ceremony|ceremonia|SE-re-mo-ni|The ceremony is at the church.
+legend|leyenda|LE-yend|There is a legend about this lake.
+myth|mito|MIZ|The myth explains the stars.
+sun / power|sol / poder|SAN / PAU-er|The sun has power in Inca culture.
+proud|orgulloso|PRAUD|I am proud of my country.
+cookbook / recipe|libro de cocina / receta|CUK-buk / RE-si-pi|This recipe is in my grandma's cookbook.
+traditional games|juegos tradicionales|tra-DI-sho-nal GEIMS|We play traditional games like the spinning top.
+celebrate|celebrar|SE-le-breit|We celebrate in September.
+time-honored sports|deportes de larga tradición|taim-ON-erd SPORTS|Rodeo is a time-honored sport.`.split("\n").map(l=>l.split("|"));
+
+// GRAMÁTICA: [título, HTML explicativo]
+const GR=[
+["Present perfect","<p><b>have/has + participio.</b> Habla de experiencias sin decir cuándo.</p><p>I <b>have seen</b> fireworks. · She <b>has been</b> to La Tirana. · We <b>have learned</b> about heritage.</p><p>Negativo: I haven't been. Pregunta: Have you ever tried a feast?</p><p class='es'><b>vs. pasado simple:</b> con fecha exacta (yesterday, in 2022, last year) usa pasado simple: I <b>went</b> to Chiloé <u>in 2022</u>. Error: I have went.</p>"],
+["Used to","<p><b>used to + verbo</b>: hábito del pasado que ya no ocurre.</p><p>I <b>used to play</b> with a spinning top. · Did you <b>use to</b> go to the parade? (pregunta/negativo sin -d)</p><p class='es'>Error: I use to play → I used to play.</p>"],
+["Connectors","<ul><li><b>Although</b> (aunque): Although it was cold, we went.</li><li><b>However</b> (sin embargo): It is crowded. However, it is fun.</li><li><b>In addition</b> (además) · <b>On the other hand</b> (por otro lado)</li><li>Secuencia: <b>First, then, next, finally</b>.</li></ul>"],
+["Giving opinions","<p><b>In my opinion</b>, tradition is important.<br><b>I think</b> the carnival is wonderful.<br><b>From my point of view</b>, we must respect all cultures.</p><p class='es'>Puedes agregar because + razón.</p>"],
+["Comparatives & superlatives","<p>Corto: big → bigger than / the biggest. Largo: <b>more crowded than</b> / <b>the most colorful</b>.</p><p>Fiestas Patrias is <b>more crowded than</b> a normal weekend. Diwali is <b>the most colorful</b> festival I know.</p><p class='es'>Irregulares: good → better → the best.</p>"]];
+
+// FONÉTICA
+const PH=[["tradition","tra-DI-shen"],["celebration","se-le-BREI-shen"],["information","in-for-MEI-shen"],["invitation","in-vi-TEI-shen"],["decoration","de-co-REI-shen"],["ceremony (sin -tion)","SE-re-mo-ni"]];
+
+// TEXTOS: [id, título, texto, preguntas]
+const RD=[
+["r1","🇨🇱 Fiestas Patrias","In September, Chileans celebrate Fiestas Patrias. Families gather in fondas, big tents with food and music. People eat empanadas and dance the cueca, the national dance. Children fly kites in the park. My grandfather says he used to play with a spinning top when he was young. Although the weather is sometimes windy, the celebration is wonderful. Everyone feels proud of the country's heritage.",[
+["Where do families gather?",["In fondas","In schools","In churches"],0,"Literal: 'Families gather in fondas'."],
+["What is the cueca?",["A national dance","A food","A kite"],0,"Literal: 'the cueca, the national dance'."],
+["Why is the grandfather mentioned?",["He remembers old games","He dislikes the party","He cooks empanadas"],0,"Inferencia: 'used to play' = recuerda juegos del pasado."],
+["'Windy' means…",["con viento","lluvioso","frío"],0,"Vocabulario en contexto: kites + weather → wind = viento."]]],
+["r2","🇺🇸 Thanksgiving","Thanksgiving is celebrated in the United States on the fourth Thursday of November. Families travel to be together and have a big feast. They usually eat turkey, mashed potatoes and pumpkin pie. Before dinner, people say what they are thankful for. The tradition began in 1621, when settlers and Native Americans shared a meal. However, for some people, the day is also a time to remember history.",[
+["When is Thanksgiving?",["Fourth Thursday of November","25 December","31 October"],0,"Literal: 'fourth Thursday of November'."],
+["What do people say before dinner?",["What they are thankful for","A song","Nothing"],0,"Literal: 'say what they are thankful for'."],
+["Why do families travel?",["To be together","To buy gifts","To see fireworks"],0,"Inferencia: 'travel to be together'."],
+["'Feast' means…",["banquete","juego","baile"],0,"Contexto: turkey, pie → comida grande."]]],
+["r3","🇮🇳 Diwali","Diwali is the Hindu festival of lights, celebrated in India in October or November. It lasts five days. Families clean their houses and decorate the doors with colorful patterns called rangoli. At night, they light small oil lamps, called diyas, and enjoy fireworks. People wear new clothes and share sweets. The festival represents the victory of light over darkness. In addition, many people visit the temple to pray.",[
+["What does Diwali represent?",["Light over darkness","The new year","The harvest"],0,"Literal: 'victory of light over darkness'."],
+["How long is Diwali?",["Five days","One day","Two weeks"],0,"Literal: 'It lasts five days'."],
+["What are diyas?",["Oil lamps","Sweets","Clothes"],0,"Literal: 'small oil lamps, called diyas'."],
+["'In addition' means…",["además","sin embargo","finalmente"],0,"Conector de suma."]]]];
+
+const QS=[
+["'Ancestor' means…",["antepasado","vecino","héroe"],0,"Ancestor = antepasado."],
+["'Crowded' means…",["lleno de gente","colorido","antiguo"],0,"Crowded = con mucha gente."],
+["'Fireworks' are…",["fuegos artificiales","disfraces","banderas"],0,"Fireworks = fuegos artificiales."],
+["I ___ to Peru twice.",["have been","was","am being"],0,"Experiencia sin fecha → present perfect."],
+["I ___ to Peru in 2022.",["went","have gone","have been"],0,"Fecha exacta → pasado simple."],
+["As a child, I ___ play with a spinning top.",["used to","use to","was used"],0,"Used to + verbo."],
+["I love the carnival; ___, it is very crowded.",["however","in addition","finally"],0,"However = contraste."],
+["___ it was raining, we enjoyed the parade.",["Although","In addition","Next"],0,"Although = aunque."],
+["The carnival is ___ than the ceremony.",["more crowded","most crowded","crowdeder"],0,"Comparativo largo: more + adj + than."],
+["It is ___ colorful festival in the country.",["the most","more","most of"],0,"Superlativo: the most + adj."],
+["___ my opinion, tradition is important.",["In","On","At"],0,"Expresión fija: In my opinion."],
+["'-tion' in 'tradition' sounds…",["/ʃən/","/tion/","/tʃən/"],0,"-tion = /ʃən/."],
+["'Feast' means…",["banquete","leyenda","ritual"],0,"Feast = banquete."],
+["'Costume' means…",["disfraz","costumbre","ceremonia"],0,"Falso amigo: costume = disfraz."],
+["First, we cook. ___, we eat.",["Then","However","Although"],0,"Then = luego (secuencia)."]];
+const FILL=[["I have ___ (see) fireworks in Valparaíso.","seen"],["As a child, I ___ to play games at the fiesta.","used"],["___ the carnival is crowded, I like it.","although"],["Diwali is ___ colorful festival of all.","the most"],["She has ___ (be) to La Tirana.","been"],["Let's protect our ___: the traditions of our ancestors.","heritage"]];
+const ORD=["I have never seen a carnival","We used to celebrate with our grandparents","The parade is more crowded than the feast","In my opinion tradition is important"];
+const MAT=[["although","aunque"],["however","sin embargo"],["in addition","además"],["on the other hand","por otro lado"],["finally","finalmente"],["then","luego"]];
+const TF=[["Fiestas Patrias is in September.",["True","False"],0,"Texto 1: 'In September…'."],["Children fly kites at Thanksgiving.",["True","False"],1,"Los kites son de Fiestas Patrias."],["Thanksgiving began in 1621.",["True","False"],0,"Texto 2."],["Diwali lasts one day.",["True","False"],1,"Dura cinco días."],["Families light oil lamps at Diwali.",["True","False"],0,"Texto 3: diyas."],["Sofia has never been to La Tirana.",["True","False"],1,"Ha ido dos veces."]];
+
+/* ===== CÓDIGO ===== */
+const $=id=>document.getElementById(id);
+const TASKS=["flash","quiz","fill","order","match","tf","r1","r2","r3","sim"];
+let st={};try{st=JSON.parse(localStorage.getItem("st")||"{}")}catch(e){}
+function save(){try{localStorage.setItem("st",JSON.stringify(st))}catch(e){}}
+function prog(){const n=TASKS.filter(t=>st[t]).length;$("pg").firstElementChild.style.width=n/TASKS.length*100+"%";$("pg").setAttribute("aria-valuenow",Math.round(n/TASKS.length*100));$("ps").textContent=`Progreso: ${n}/${TASKS.length} actividades`}
+function done(k){st[k]=1;save();prog()}
+function resetAll(){st={};save();prog();alert("Progreso borrado")}
+const E=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e};
+function shuf(a){return a.map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1])}
+
+// Navegación
+const TABS=[["inicio","Inicio"],["vocab","Vocabulario"],["gram","Gramática"],["fon","Fonética"],["read","Reading"],["ej","Ejercicios"],["sim","Simulacro"],["tips","Tips"]];
+TABS.forEach(([id,n])=>{const b=E("button","",n);b.dataset.id=id;b.onclick=()=>{show(id);$("nav").classList.remove("open");$("ham").setAttribute("aria-expanded","false")};$("nav").append(b)});
+function show(id){document.querySelectorAll("section").forEach(s=>s.classList.toggle("on",s.id==id));document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("on",b.dataset.id==id));scrollTo(0,0);history.replaceState(null,"","#"+id)}
+$("ham").onclick=()=>{const o=$("nav").classList.toggle("open");$("ham").setAttribute("aria-expanded",o)};
+function theme(t){document.documentElement.dataset.theme=t;try{localStorage.setItem("th",t)}catch(e){}}
+let th="light";try{th=localStorage.getItem("th")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")}catch(e){}
+theme(th);$("th").onclick=()=>theme(document.documentElement.dataset.theme=="dark"?"light":"dark");
+
+// Cuestionario genérico con corrección y feedback
+function mcq(el,qs,key,cb){el.innerHTML="";let n=0,ok=0;const sc=E("p","sc","Puntaje: 0/"+qs.length);el.append(sc);
+qs.forEach((q,i)=>{const d=E("div","q","<b>"+(i+1)+".</b> "+q[0]);const ex=E("p","ex");ex.hidden=true;
+q[1].forEach((o,j)=>{const b=E("button","opt",o);b.onclick=()=>{if(d.dataset.d)return;d.dataset.d=1;n++;if(j==q[2]){ok++;b.classList.add("good")}else{b.classList.add("bad");d.querySelectorAll(".opt")[q[2]].classList.add("good")}
+ex.hidden=false;ex.textContent=(j==q[2]?"✅ ":"❌ ")+q[3];sc.textContent="Puntaje: "+ok+"/"+qs.length;el._ok=ok;el._n=n;if(n==qs.length){if(key)done(key);if(cb)cb(ok)}};d.append(b)});d.append(ex);el.append(d)});
+if(!cb){const r=E("button","np","🔄 Reiniciar");r.onclick=()=>mcq(el,qs,key);el.append(r)}}
+
+// Vocabulario
+let fi=0,fo=shuf(VOC.map((v,i)=>i));
+function flash(){const v=VOC[fo[fi]],h=$("fl");h.innerHTML="";const c=E("div","fc");c.tabIndex=0;c.setAttribute("role","button");c.setAttribute("aria-label","Tarjeta, toca para voltear");c.innerHTML=`<div class="fi"><div class="s"><h3>${v[0]}</h3><span class="es">${v[2]}</span></div><div class="s b"><b>${v[1]}</b><span>${v[3]}</span></div></div>`;c.onclick=()=>c.classList.toggle("f");c.onkeydown=e=>{if(e.key=="Enter"||e.key==" "){e.preventDefault();c.click()}};
+const nav=E("div");nav.style.textAlign="center";nav.innerHTML=`<span class="es">${fi+1}/${VOC.length}</span> `;
+[["◀",()=>{fi=(fi+VOC.length-1)%VOC.length}],["▶",()=>{fi++;if(fi>=VOC.length){fi=0;done("flash")}}]].forEach(([t,f])=>{const b=E("button","",t);b.onclick=()=>{f();flash()};nav.append(b)});h.append(c,nav)}
+flash();
+VOC.forEach(v=>{const c=E("div","c",`<b>${v[0]}</b><br>${v[1]} <span class="es">· ${v[2]}</span><br><i>${v[3]}</i>`);$("vl").append(c)});
+
+GR.forEach(g=>$("gr").append(E("div","c","<h3>"+g[0]+"</h3>"+g[1])));
+$("ph").innerHTML="<div class='tw'><table><tr><th>Palabra</th><th>Se lee (aprox.)</th></tr>"+PH.map(w=>"<tr><td><b>"+w[0]+"</b></td><td>"+w[1]+"</td></tr>").join("")+"</table></div><p class='es'>Practica en voz alta: repite cada palabra 3 veces terminando con \"shen\".</p>";
+
+// Reading y Listening
+RD.forEach(r=>{const d=E("div","c","<h3>"+r[1]+"</h3><p>"+r[2]+"</p>");const q=E("div");d.append(q);$("rd").append(d);mcq(q,r[3],r[0])});
+
+mcq($("quiz"),QS,"quiz");mcq($("tf"),TF,"tf");
+
+// Fill
+function fill(){const h=$("fill");h.innerHTML="";const ins=[];FILL.forEach((f,i)=>{const d=E("div","q");const p=f[0].split("___");d.append(p[0]);const inp=E("input");inp.type="text";inp.setAttribute("aria-label","Respuesta "+(i+1));inp.size=10;inp.autocapitalize="none";d.append(inp,p[1]||"");const m=E("p","ex");m.hidden=true;d.append(m);ins.push([inp,m,f[1]]);h.append(d)});
+const b=E("button","pri","Revisar");b.onclick=()=>{let k=0;ins.forEach(([i,m,a])=>{const o=i.value.trim().toLowerCase()==a;if(o)k++;i.className=o?"good":"bad";m.hidden=false;m.textContent=o?"✅ Correct!":"❌ Respuesta: "+a});$("fs").textContent=k+"/"+FILL.length;if(k==FILL.length)done("fill")};
+const r=E("button","","🔄 Reiniciar");r.onclick=fill;const s=E("span","sc");s.id="fs";h.append(b," ",r," ",s)}fill();
+
+// Order
+function order(){const h=$("ord");h.innerHTML="";let ok=0,n=0;ORD.forEach(s=>{const d=E("div","q");const out=E("p","ex","&nbsp;");const bank=E("div");const sel=[];
+shuf(s.split(" ")).forEach(w=>{const c=E("button","chip",w);c.onclick=()=>{if(c.disabled)return;c.disabled=1;sel.push(w);out.textContent=sel.join(" ")};bank.append(c)});
+const ck=E("button","pri","Revisar"),cl=E("button","","Borrar");const m=E("span");
+ck.onclick=()=>{const o=sel.join(" ")==s;m.textContent=o?" ✅ Correct!":" ❌ "+s;if(o&&!d.dataset.k){d.dataset.k=1;ok++;if(ok==ORD.length)done("order")}};
+cl.onclick=()=>{sel.length=0;out.innerHTML="&nbsp;";bank.querySelectorAll("button").forEach(b=>b.disabled=0);m.textContent=""};
+d.append(bank,out,ck," ",cl,m);h.append(d)});const r=E("button","","🔄 Reiniciar");r.onclick=order;h.append(r)}order();
+
+// Match
+function match(){const h=$("mat");h.innerHTML="";const opts=shuf(MAT.map(m=>m[1]));const sels=[];MAT.forEach(m=>{const d=E("div","q","<b>"+m[0]+"</b> → ");const s=E("select");s.setAttribute("aria-label",m[0]);s.innerHTML="<option value=''>Elige…</option>"+opts.map(o=>"<option>"+o+"</option>").join("");d.append(s);const x=E("span");d.append(x);sels.push([s,x,m[1]]);h.append(d)});
+const b=E("button","pri","Revisar");b.onclick=()=>{let k=0;sels.forEach(([s,x,a])=>{const o=s.value==a;if(o)k++;x.textContent=o?" ✅":" ❌ "+a});if(k==MAT.length)done("match");$("ms").textContent=k+"/"+MAT.length};
+const r=E("button","","🔄 Reiniciar");r.onclick=match;const s=E("span","sc");s.id="ms";h.append(b," ",r," ",s)}match();
+
+// Writing
+$("wr").innerHTML=`<p><b>Prompt:</b> Write 6-8 sentences about a tradition you celebrate with your family. Say what you used to do, what you have done, and give your opinion.</p><p class="es">Guía: First, … Then, … However, … In my opinion, …</p><textarea aria-label="Tu texto" id="wt"></textarea><p class="es" id="wc">0 palabras</p>
+<div id="ck">`+["Used 'used to' once","Used present perfect once","Used 2+ connectors","Gave my opinion","Checked spelling of -tion words"].map(c=>`<label><input type="checkbox"> ${c}</label><br>`).join("")+`</div>`;
+$("wt").oninput=e=>$("wc").textContent=(e.target.value.trim().split(/\s+/).filter(Boolean).length)+" palabras";
+
+// Simulacro
+let tint;$("sb").onclick=()=>{const pool=[...QS,...RD.flatMap(r=>r[3]),...TF];const qs=shuf(pool).slice(0,20);let t=900;$("sr").innerHTML="";clearInterval(tint);
+const fin=ok=>{clearInterval(tint);const p=Math.round(ok/20*100);$("sr").innerHTML=`<div class="c"><h3>Resultado: ${ok}/20 (${p}%)</h3><p>${p>=85?"🌟 ¡Excelente! Estás listo/a.":p>=60?"👍 Bien. Repasa los errores marcados en rojo.":"📚 Repasa Vocabulario, Gramática y Reading, y vuelve a intentar."}</p></div>`;done("sim")};
+mcq($("sq"),qs,null,fin);tint=setInterval(()=>{t--;$("tm").textContent="⏱ "+Math.floor(t/60)+":"+String(t%60).padStart(2,"0");if(t<=0){fin($("sq")._ok||0);document.querySelectorAll("#sq .q").forEach(q=>q.dataset.d=1)}},1000)};
+
+show(location.hash.slice(1)&&$(location.hash.slice(1))?location.hash.slice(1):"inicio");prog();
+</script></body></html>
